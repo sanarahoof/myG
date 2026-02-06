@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyG</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+    crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #000000;
+    }
+    .header {
+      background-color: #000000;
+      color: orangered;
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+      gap: 20px; /* space between logo and search */
+    }
+    .logo {
+      font-size: 65px;
+      font-weight: bold;
+    }
+    .search-box {
+      flex: 1; /* makes search bar stretch */
+      max-width: 1000px; /* limit maximum width */
+    }
+    .form-control {
+      background-color: black;
+      color: white;
+      border: 1px solid rgb(17, 0, 255);
+    }
+    .form-control::placeholder {
+      color: gray;
+    }
+    .input-group-text {
+      background-color: black;
+      border: 1px solid rgb(55, 0, 255);
+      color: rgb(51, 0, 255);
+    }
+      body {
+      background-color: #000;
+      color: white;
+    }
+    .icon-box {
+      display: flex;
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .icon-btn {
+      width: 50px;
+      height: 45px;
+      border: 1px solid #333;
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: top;
+      font-size: 24px;
+      color: #007bff; /* Blue icons */
+      background-color: #111; /* Dark background */
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .icon-btn:hover {
+      background-color: #222;
+      transform: scale(1.1);
+    }
+    
+    navbar-dark {
+      background-color:black; /* same dark bg like your image */
+      
+    }
+    .navbar-nav .nav-link {
+      color: #fcf9f9 !important;
+      font-weight: 500;
+      margin-right: 10px;
+    }
+    .navbar-nav .nav-link:hover {
+      color: #5500ff !important; /* gold highlight on hover */
+    }
+   
+   
+  #carouselExampleInterval {
+    max-height:500px;
+    overflow: hidden;
+    border-radius: 50px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3); 
+    
+  }
+
+ 
+  #carouselExampleInterval .carousel-item img {
+    object-fit: cover; 
+    height: 500px;   
+    width: 10%;
+  }
+
+  .carousel-control-prev-icon,
+  .carousel-control-next-icon {
+    background-color: rgb(145, 91, 91);
+    border-radius: 50%;
+    padding: 5px;
+    
+  }
+
+
+  .carousel-indicators [data-bs-target] {
+    background-color: #000;
+  }
+
+  .carousel-indicators .active {
+    background-color: #f00; 
+  }
+  .h1{
+      text-align: left;
+      padding: 40px;
+      font-size: 20px;
+      font-weight: 200;
+      background-color: rgb(187, 122, 122);
+      color: #222;
+  }
+  .product-card {
+    border-radius: 10px;
+    padding: 15px;
+    background: #111827; /* dark bg */
+    color: #fff;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+  .product-card:hover {
+    transform: translateY(-5px);
+  }
+  .product-card img {
+    max-height: 180px;
+    object-fit: contain;
+    margin-bottom: 10px;
+  }
+  .price {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #0d6efd; /* bootstrap blue */
+  }
+  .mrp {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 0.9rem;
+  }
+  .product-card {
+    background: #111827;  /* dark background */
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+  }
+  .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+  }
+  .product-card img {
+    max-height: 220px;
+    object-fit: contain;
+    margin-bottom: 12px;
+  }
+  .price {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #0d6efd; /* Bootstrap blue */
+  }
+  .discount-badge {
+    font-size: 0.9rem;
+    background: #1e40af;
+    margin-left: 8px;
+  }
+  .mrp {
+    font-size: 0.9rem;
+    text-decoration: line-through;
+    color: #aaa;
+  }
+  .in-stock {
+    color: #22c55e; /* green */
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+  }
+  .product-cards {
+    border-radius: 10px;
+    padding: 15px;
+    background: #111827; /* dark bg */
+    color: #fff;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+  .product-cards:hover {
+    transform: translateY(-5px);
+  }
+  .product-cards img {
+    max-height: 180px;
+    object-fit: contain;
+    margin-bottom: 10px;
+  }
+  .price {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #0d6efd; /* bootstrap blue */
+  }
+  .mrp {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 0.9rem;
+  }
+  .product-cards{
+    background: #111827;  /* dark background */
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+  }
+  .product-cards:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+  }
+  .product-cards img {
+    max-height: 220px;
+    object-fit: contain;
+    margin-bottom: 12px;
+  }
+  .price {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #0d6efd; /* Bootstrap blue */
+  }
+  .discount-badge {
+    font-size: 0.9rem;
+    background: #1e40af;
+    margin-left: 8px;
+  }
+  .mrp {
+    font-size: 0.9rem;
+    text-decoration: line-through;
+    color: #aaa;
+  }
+  .in-stock {
+    color: #22c55e; /* green */
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+  }
+
+    body {
+      background-color: #0d0d0d;
+      color: white;
+    }
+    .card {
+      background-color: #111;
+      border: none;
+      border-radius: 15px;
+      padding: 15px;
+      transition: transform 0.3s ease;
+      height: 100%;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+    }
+    .price {
+      font-size: 1.3rem;
+      font-weight: bold;
+      color: #00aaff;
+    }
+    .discount {
+      background-color: #002244;
+      color: #00ccff;
+      font-size: 0.9rem;
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    .mrp {
+      text-decoration: line-through;
+      color: gray;
+    }
+    .stock {
+      color: #00ff66;
+      font-size: 0.9rem;
+    }
+    .btn-cart {
+      width: 100%;
+      margin-top: 10px;
+    }
+    .tag {
+      background: #00cc88;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      color: black;
+      font-weight: bold;
+    }
+    .carousel-control-prev,
+    .carousel-control-next {
+      filter: invert(100%);
+    }
+    
+    body {
+      background-color: #0d0d0d;
+      color: white;
+    }
+    .card {
+      background-color: #111;
+      border: none;
+      border-radius: 15px;
+      padding: 15px;
+      transition: transform 0.3s ease;
+      height: 100%;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+    }
+    .price {
+      font-size: 1.3rem;
+      font-weight: bold;
+      color: #00aaff;
+    }
+    .discount {
+      background-color: #002244;
+      color: #00ccff;
+      font-size: 0.9rem;
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    .mrp {
+      text-decoration: line-through;
+      color: gray;
+    }
+    .stock {
+      color: #00ff66;
+      font-size: 0.9rem;
+    }
+    .btn-cart {
+      width: 100%;
+      margin-top: 10px;
+    }
+    .tag {
+      background: #00cc88;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      color: black;
+      font-weight: bold;
+    }
+    .carousel-control-prev,
+    .carousel-control-next {
+      filter: invert(100%);
+    }
+    
+
+  </style>
+</head>
+<body>
+  <div class="header">
+   
+    <div class="logo">myG</div>
+    
+    
+    <div class="search-box">
+      <div class="input-group">
+        <span class="input-group-text"><i class="fa-solid fa-magnifying-glass"></i></span>
+        <input type="text" class="form-control" placeholder="Find results with">
+      </div>
+    </div>
+    <i class="bi bi-bar-chart-fill"></i>
+ 
+  <div class="icon-box">
+    <div class="icon-btn"><i class="fa-solid fa-chart-simple"></i></div>
+    <div class="icon-btn"><i class="fa-solid fa-heart"></i></div>
+    <div class="icon-btn"><i class="fa-solid fa-user"></i></div>
+    <div class="icon-btn"><i class="fa-solid fa-bag-shopping"></i></div>
+  </div>
+  </div>
+
+
+  <nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container-fluid">
+   
+    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+      
+      
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="mobileDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          Mobile Phones
+        </a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Samsung</a></li>
+          <li><a class="dropdown-item" href="#">iPhone</a></li>
+          <li><a class="dropdown-item" href="#">OnePlus</a></li>
+          <li><a class="dropdown-item" href="#">Xiaomi</a></li>
+          <li><a class="dropdown-item" href="#">Nokia</a></li>
+          <li><a class="dropdown-item" href="#">Realme</a></li>
+          <li><a class="dropdown-item" href="#">Oppo</a></li>
+          <li><a class="dropdown-item" href="#">Techno</a></li>
+          <li><a class="dropdown-item" href="#">Google</a></li>
+
+        </ul>
+      </li>
+
+     
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="emiDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          Bajaj EMI
+        </a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">mobile phone</a></li>
+          <li><a class="dropdown-item" href="#">Tablets</a></li>
+          <li><a class="dropdown-item" href="#">laptop</a></li>
+          <li><a class="dropdown-item" href="#">Tablets</a></li>
+          <li><a class="dropdown-item" href="#">smart watches</a></li>
+          <li><a class="dropdown-item" href="#">Accessories</a></li>
+          <li><a class="dropdown-item" href="#">washing machine</a></li>
+          <li><a class="dropdown-item" href="#">Refrigerator</a></li>
+          <li><a class="dropdown-item" href="#">Airconditinos</a></li>
+
+          
+
+        </ul>
+      </li>
+
+      
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="tabletDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          Tablets
+        </a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Apple iPad</a></li>
+          <li><a class="dropdown-item" href="#">Samsung Tab</a></li>
+          <li><a class="dropdown-item" href="#">Xiaomi pad</a></li>
+          <li><a class="dropdown-item" href="#">Lnovo Tablet</a></li>
+          <li><a class="dropdown-item" href="#">iball Tablet</a></li>
+          <li><a class="dropdown-item" href="#">Acer Tablet</a></li>
+          <li><a class="dropdown-item" href="#">ralme</a></li>
+          <li><a class="dropdown-item" href="#">Nokia</a></li>
+          <li><a class="dropdown-item" href="#">oppo</a></li>
+        </ul>
+      </li>
+
+    
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="laptopDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          Laptops
+        </a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">HP Laptop</a></li>
+          <li><a class="dropdown-item" href="#">Dell Laptop</a></li>
+          <li><a class="dropdown-item" href="#">Acer Laptop</a></li>
+          <li><a class="dropdown-item" href="#">Lenovo Laptop</a></li>
+          <li><a class="dropdown-item" href="#">Asus Laptop</a></li>
+          <li><a class="dropdown-item" href="#">Msi Laptop</a></li>
+          <li><a class="dropdown-item" href="#">Samsung</a></li>
+          <li><a class="dropdown-item" href="#">Mi Laptop</a></li>
+          <li><a class="dropdown-item" href="#">Avita Laptop</a></li>
+        </ul>
+      </li>
+
+      
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="tvDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          TV
+        </a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Samsung</a></li>
+          <li><a class="dropdown-item" href="#">LG</a></li>
+          <li><a class="dropdown-item" href="#">Sony</a></li>
+          <li><a class="dropdown-item" href="#">Impex</a></li>
+          <li><a class="dropdown-item" href="#">TCL</a></li>
+          <li><a class="dropdown-item" href="#">BP</a></li>
+          <li><a class="dropdown-item" href="#">Xiaomi Tv</a></li>
+          <li><a class="dropdown-item" href="#">Haier</a></li>
+          <li><a class="dropdown-item" href="#">Vu</a></li>
+          <li><a class="dropdown-item" href="#">GDOT</a></li>
+        </ul>
+      </li>
+
+     
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="accessoriesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          Accessories
+        </a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Mobile Accessories</a></li>
+          <li><a class="dropdown-item" href="#">Smart Wearables</a></li>
+          <li><a class="dropdown-item" href="#">Speakers</a></li>
+          <li><a class="dropdown-item" href="#">Computer Accessories</a></li>
+          <li><a class="dropdown-item" href="#">Cmera Accessories</a></li>
+          <li><a class="dropdown-item" href="#">Gaming Accessories</a></li>
+          <li><a class="dropdown-item" href="#">Entertaiments</a></li>
+          <li><a class="dropdown-item" href="#">Graphic Cards</a></li>
+          <li><a class="dropdown-item" href="#">Microphone</a></li>
+          <li><a class="dropdown-item" href="#">Car & Bike Essential</a></li>
+        </ul>
+      </li>
+
+     
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          Home Appliances
+        </a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Kichen Appliances</a></li>
+          <li><a class="dropdown-item" href="#">Washing Machines</a></li>
+          <li><a class="dropdown-item" href="#">Refrigerators</a></li>
+        </ul>
+      </li>
+
+     
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="acDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          Air Conditioners
+        </a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">LG Aircontainer</a></li>
+          <li><a class="dropdown-item" href="#">Samsung Air container</a></li>
+          <li><a class="dropdown-item" href="#">Voltas Air container</a></li>
+          <li><a class="dropdown-item" href="#">Gotrej Air container</a></li>
+          <li><a class="dropdown-item" href="#">Lloyed Air container</a></li>
+          <li><a class="dropdown-item" href="#">Whirpool Air container</a></li>
+          <li><a class="dropdown-item" href="#">Carrier Air container</a></li>
+          <li><a class="dropdown-item" href="#">Daikin Air container</a></li>
+          <li><a class="dropdown-item" href="#">IFB Air container</a></li>
+          <li><a class="dropdown-item" href="#">BPL Air container</a></li>
+          <li><a class="dropdown-item" href="#">Blue Star</a></li>
+          <li><a class="dropdown-item" href="#">Haier Air container</a></li>
+          <li><a class="dropdown-item" href="#">Kelvinator</a></li>
+          <li><a class="dropdown-item" href="#">Hyundai Air container</a></li>
+
+        </ul>
+      </li>
+
+      
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="smallDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          Small Appliances
+        </a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Fans</a></li>
+          <li><a class="dropdown-item" href="#">Icons</a></li>
+          <li><a class="dropdown-item" href="#">Water Heater</a></li>
+          <li><a class="dropdown-item" href="#">Water purifier</a></li>
+          <li><a class="dropdown-item" href="#">Air coolers</a></li>
+          <li><a class="dropdown-item" href="#">Vaccum cleaners</a></li>
+          <li><a class="dropdown-item" href="#">Sweing machine</a></li>
+          <li><a class="dropdown-item" href="#">Voltage stablizer</a></li>
+          <li><a class="dropdown-item" href="#">Inverters</a></li>
+          <li><a class="dropdown-item" href="#">Emergency Lights</a></li>
+          <li><a class="dropdown-item" href="#">Water dispenser</a></li>
+          <li><a class="dropdown-item" href="#">Air purifier</a></li>
+          <li><a class="dropdown-item" href="#">Torch</a></li>
+        </ul>
+      </li>
+
+     
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="careDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          Personal Care
+        </a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Trimmers</a></li>
+          <li><a class="dropdown-item" href="#">Shavers</a></li>
+          <li><a class="dropdown-item" href="#">Hair dryers</a></li>
+          <li><a class="dropdown-item" href="#">Hair Straigtness</a></li>
+          <li><a class="dropdown-item" href="#">Electric Tooth Brush</a></li>
+          <li><a class="dropdown-item" href="#">Perfumes</a></li>
+        </ul>
+      </li>
+
+      
+      
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="automationDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          Home Automation
+        </a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Smart projectors</a></li>
+          <li><a class="dropdown-item" href="#">Smart Security Accessories</a></li>
+        </ul>
+      </li>
+
+    </ul>
+  </div>
+</nav>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="10000">
+      <img src="images/BANNER_1u0s-qu.avif" class="d-block w-100" >
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="images/vivo.avif" class="d-block w-100" >
+    </div>
+    <div class="carousel-item">
+      <img src="images/vivo-work.avif" class="d-block w-100" >
+    </div>
+    <div class="carousel-item">
+      <img src="images/Washing-machine3.avif" class="d-block w-100" >
+    </div>
+    <div class="carousel-item">
+      <img src="images/WATER-HEATER.avif" class="d-block w-100" >
+    </div>
+    <div class="carousel-item">
+      <img src="images/water-Purifier3.avif" class="d-block w-100" >
+    </div>
+    <div class="carousel-item">
+      <img src="images/Untitled-2.avif" class="d-block w-100" >
+    </div>
+    <div class="carousel-item">
+      <img src="images/Bnner.avif" class="d-block w-100" >
+    </div>
+    <div class="carousel-item">
+      <img src="images/Laptop-offer-aug-201__1_.avif" class="d-block w-10" >
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div><br>
+
+<h3>Exclusive Deals-Today</h3>
+
+
+<div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+
+    <!-- Slide 1 -->
+    <div class="carousel-item active">
+      <div class="row g-3">
+        <div class="col-md-3">
+          <div class="product-card">
+            <img src="images/water_purifier-removebg-preview.png (1).avif"class="w-100" alt="Crompton Heater">
+            <p class="price">₹19,790 <span class="badge bg-primary">-19%</span></p>
+            <p class="mrp">₹24,400</p>
+            <p>AO Smith P4 RO + SCMT + UV + Water Purifier</p>
+            <button class="btn btn-primary btn-sm">Add to Cart</button>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <img src="images/water_purifier-removebg-preview.png.avif" class="w-100" alt="Crompton Heater">
+            <p class="price">₹7,490 <span class="badge bg-primary">-25%</span></p>
+            <p class="mrp">₹10,000</p>
+            <p>USHA Water Dispenser 3TAP/18U TT</p>
+            <button class="btn btn-primary btn-sm">Add to Cart</button>
+            
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <img src="images/heater1-removebg-preview.png.avif"class="w-100" alt="BPL WATER-HEATER">
+            <p class="price">₹6,990 <span class="badge bg-primary">-36%</span></p>
+            <p class="mrp">₹10,999</p>
+            <p>BPL Water Heater | 10L</p>
+            <button class="btn btn-primary btn-sm">Add to Cart</button>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="product-card">
+            <img src="images/31dDkDzpnNL-removebg-preview.png.avif"class="w-100" alt="Crompton Heater">
+            <p class="price">₹7,200 <span class="badge bg-primary">-36%</span></p>
+            <p class="mrp">₹11,300</p>
+            <p>Crompton Classic Electric Water Heater</p>
+            <button class="btn btn-primary btn-sm">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+
+  
+  <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div><br>
+
+ <img src="images/washing-machine.avif"class="card-img-bottom" alt="...">
+</div>
+
+
+<div class="container my-4">
+  <div class="row g-4">
+
+    <!-- Product 1 -->
+    <div class="col-md-3">
+      <div class="product-card">
+        <img src="images/wm1-removebg-preview.png.avif"class="w-100" alt="Haier">
+        <p class="price">₹27,990 <span class="badge discount-badge">-38%</span></p>
+        <p class="mrp">₹45,000</p>
+        <p>Haier Fully Automatic Front Load Washing Machine | 7 Kg | 5 Star</p>
+        <p class="in-stock">✔ In stock</p>
+        <button class="btn btn-primary w-100">Add to cart</button>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="col-md-3">
+      <div class="product-card">
+        <img src="images/wm-godrej-fl-80kg-wfeon-crs-8012-50-fkedm-mtbk683d737e22b78-removebg-preview.png.avif"class="w-100" alt="Godrej">
+        <p class="price">₹30,990 <span class="badge discount-badge">-40%</span></p>
+        <p class="mrp">₹52,000</p>
+        <p>Godrej Fully Automatic Front Load Washing Machine | 8 Kg | 5 Star</p>
+        <p class="in-stock">✔ In stock</p>
+        <button class="btn btn-primary w-100">Add to cart</button>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="product-card">
+        <img src="images/T80V4MB1S-350X350-removebg-preview.png (1).avif"class="w-100" alt="LG">
+        <p class="price">₹25,090 <span class="badge discount-badge">-24%</span></p>
+        <p class="mrp">₹32,990</p>
+        <p>LG Fully Automatic Top Load Washing Machine | In-built Heater</p>
+        <p class="in-stock">✔ In stock</p>
+        <button class="btn btn-primary w-100">Add to cart</button>
+      </div>
+    </div>
+
+   
+    <div class="col-md-3">
+      <div class="product-card">
+        <img src="images/1_d3a9afa6-75f3-47fe-928e-797a3f78ed21-removebg-preview.png.avif"class="w-100" alt="IFB">
+        <p class="price">₹45,500 <span class="badge discount-badge">-26%</span></p>
+        <p class="mrp">₹61,390</p>
+        <p>IFB Front Load Washing Machine | 9 Kg | Executive MXC 9014</p>
+        <p class="in-stock">✔ In stock</p>
+        <button class="btn btn-primary w-100">Add to cart</button>
+      </div>
+    </div>
+
+
+    <div class="col-md-3">
+      <div class="product-card">
+        <img src="images/1.KP-001_1.jpeg.avif"class="w-100" alt="Samsung">
+        <p class="price">₹22.030.00<span class="badge discount-badge">-26%</span></p>
+        <p class="mrp">₹31.999</p>
+        <p>Samsung fully Automatic Top load washing machine</p>
+        <p class="in-stock">✔ In stock</p>
+        <button class="btn btn-primary w-100">Add to cart</button>
+      </div>
+    </div>
+
+
+
+     <div class="col-md-3">
+      <div class="product-card">
+        <img src="images/bpl-9-kg-top-loading-semi-automatic-washing-machine-bws-n90efldp-digital-o494338472-p611150102-0-202503131512-removebg-preview.png.avif"class="w-100" alt="Samsung">
+        <p class="price">₹11.999.00<span class="badge discount-badge">-48%</span></p>
+        <p class="mrp">₹31.999</p>
+        <p>BPL tOP loading semi Automatic Washing Machine</p>
+        <p class="in-stock">✔ In stock</p>
+        <button class="btn btn-primary w-100">Add to cart</button>
+      </div>
+    </div>
+
+
+    <div class="col-md-3">
+      <div class="product-card">
+        <img src="images/315514_12_lwjzhm.webp.avif"class="w-100" alt="LG">
+        <p class="price">₹22.030.00<span class="badge discount-badge">-26%</span></p>
+        <p class="mrp">₹31.999</p>
+        <p>LG 9 kg 5star wifi inverter fully Automatic Top loading washing machine
+        <p class="in-stock">✔ In stock</p>
+        <button class="btn btn-primary w-100">Add to cart</button>
+      </div>
+    </div>
+
+
+      <div class="col-md-3">
+      <div class="product-card">
+        <img src="images/313735_0_zu4fra.jpg_-removebg-preview.png.avif"class="w-100" alt="IFB">
+        <p class="price">₹62,899.00<span class="badge discount-badge">-15%</span></p>
+        <p class="mrp">₹31.999</p>
+        <p>IFB Executive plus zxs washerdryer refresher 10/3/kg
+        <p class="in-stock">✔ In stock</p>
+        <button class="btn btn-primary w-100">Add to cart</button>
+      </div>
+    </div>
+
+
+
+  </div>
+</div>
+
+
+ <img src="images/Untitled-1.avif"class="card-img-bottom" alt="...">
+
+<div class="container my-4">
+  <div class="row g-4">
+
+    
+    
+    <div class="col-md-3">
+      <div class="product-card">
+        <img src="images/st1_azyp-v8-removebg-preview.png.avif"class="w-100" alt="Kettle">
+        <p class="price">₹590.00 <span class="badge discount-badge">-60%</span></p>
+        <p class="mrp">₹1460.00</p>
+        <p>Impex sreamer 1801 Electric Kettle | 1.8 L | Black</p>
+        <p class="in-stock">✔ In stock</p>
+        <button class="btn btn-primary w-100">Add to cart</button>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="col-md-3">
+      <div class="product-card">
+        <img src="images/1.KP-001_1.jpeg.avif"class="w-100" alt="Godrej">
+        <p class="price">₹6490.00 <span class="badge discount-badge">-30%</span></p>
+        <p class="mrp">₹52,000</p>
+        <p>preethi cocusta coconut scraper&citrus juicer|Dual productio | 8 Kg | 5 Star</p>
+        <p class="in-stock">✔ In stock</p>
+        <button class="btn btn-primary w-100">Add to cart</button>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="product-card">
+        <img src="images/51ZtisaztlL._SX679_-removebg-preview.png.avif"class="w-100" alt="LG">
+        <p class="price">₹3,290 <span class="badge discount-badge">-13%</span></p>
+        <p class="mrp">₹3700</p>
+        <p>Mr buttler italia soda maker | Black</p>
+        <p class="in-stock">✔ In stock</p>
+        <button class="btn btn-primary w-100">Add to cart</button>
+      </div>
+    </div>
+
+   
+    <div class="col-md-3">
+      <div class="product-card">
+        <img src="images/1_1vqg-ch-removebg-preview.png.avif"class="w-100" alt="IFB">
+        <p class="price">₹8888 <span class="badge discount-badge">-60%</span></p>
+        <p class="mrp">₹24,999.0</p>
+        <p>MI Xiaomi ROBOT VACCUM -MOP 2i 2200 pa powerful suction 450 m... </p>
+        <p class="in-stock">✔ In stock</p>
+        <button class="btn btn-primary w-100">Add to cart</button>
+      </div>
+    </div>
+
+
+    
+    
+
+
+
+
+<img src="images/gaming-laptop.avif"class=card-img-bottom alt="...">
+<div class="container my-4">
+  <div class="row g-4">
+  </div>
+
+
+
+
+    
+<div class="container py-5">
+
+  <div id="laptopCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-md-3">
+            <div class="card text-center">
+              <img src="images/313735_0_zu4fra.jpg_-removebg-preview.png.avif" class="card-img-top" alt="ASUS Vivobook">
+              <div class="card-body">
+                <span class="tag">2Fast Delivery</span>
+                <h5 class="price mt-2">₹35,990.00 <span class="discount">-29%</span></h5>
+                <p class="mrp">MRP: ₹50,990.00</p>
+                <p class="small">ASUS Vivobook Go 15 AMD Ryzen 3 | 8GB | 512GB SSD</p>
+                <p class="stock">✔ In stock</p>
+                <button class="btn btn-primary btn-cart">Add to cart</button>
+              </div>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="col-md-3">
+            <div class="card text-center">
+              <img src="images/710Yo1A4fzL._SL1500_-removebg-preview__1_.png.avif"class="card-img-top" alt="HP Laptop">
+              <div class="card-body">
+                <span class="tag">2Fast Delivery</span>
+                <h5 class="price mt-2">₹46,990.00 <span class="discount">-16%</span></h5>
+                <p class="mrp">MRP: ₹55,691.00</p>
+                <p class="small">HP | Ryzen 5 | 16GB | 512GB SSD | Natural Silver</p>
+                <p class="stock">✔ In stock</p>
+                <button class="btn btn-primary btn-cart">Add to cart</button>
+              </div>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="col-md-3">
+            <div class="card text-center">
+              <img src="images/71MTOpvghfL._SL1500_-removebg-preview.png.avif" class="card-img-top" alt="Asus TUF">
+              <div class="card-body">
+                <span class="tag">2Fast Delivery</span>
+                <h5 class="price mt-2">₹76,990.00 <span class="discount">-21%</span></h5>
+                <p class="mrp">MRP: ₹96,990.00</p>
+                <p class="small">Asus TUF F16 Gaming Laptop | Intel i5 210H | 16GB</p>
+                <p class="stock">✔ In stock</p>
+                <button class="btn btn-primary btn-cart">Add to cart</button>
+              </div>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="col-md-3">
+            <div class="card text-center">
+              <img src="images/c08192495_45-removebg-preview.png.avif"class="card-img-top" alt="HP Victus">
+              <div class="card-body">
+                <span class="tag bg-warning">Bajaj EMI Available</span>
+                <h5 class="price mt-2">₹70,990.00 <span class="discount">-26%</span></h5>
+                <p class="mrp">MRP: ₹95,500.00</p>
+                <p class="small">HP Victus Gaming Laptop | 13th Gen i5 | 16GB | 512GB</p>
+                <p class="stock">✔ In stock</p>
+                <button class="btn btn-primary btn-cart">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 (duplicate sample, replace with more products) -->
+      <div class="carousel-item">
+        <div class="row g-4">
+          <!-- Duplicate 4 more cards (or new products) -->
+          <div class="col-md-3">
+            <div class="card text-center">
+              <img src="images/25565228746_IdeaPadSlim3ArcticGreyIMG_202301091224261745256397143-removebg-preview.png.avif" class="card-img-top" alt="ASUS Vivobook">
+              <div class="card-body">
+                <span class="tag">2Fast Delivery</span>
+                <h5 class="price mt-2">₹39,990.00 <span class="discount">-20%</span></h5>
+                <p class="mrp">MRP: ₹49,990.00</p>
+                <p class="small">ASUS Vivobook 16 AMD Ryzen 5 | 8GB | 512GB SSD</p>
+                <p class="stock">✔ In stock</p>
+                <button class="btn btn-primary btn-cart">Add to cart</button>
+              </div>
+            </div>
+          </div>
+          <!-- Add 3 more cards here -->
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Carousel Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#laptopCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#laptopCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+<footer class="bg-dark text-white pt-5">
+  <div class="container">
+    <div class="row">
+      <!-- Buyer's Account -->
+      <div class="col-md-4 mb-3">
+        <h6 class="fw-bold">Buyer's Account</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">Sign in</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Orders</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Wish list</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Comparison list</a></li>
+        </ul>
+      </div>
+
+      <!-- Shop -->
+      <div class="col-md-4 mb-3">
+        <h6 class="fw-bold">Shop</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">Corporate</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Blog</a></li>
+          <li><a href="#" class="text-white text-decoration-none">About Us</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Store Locator</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Career</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Terms and conditions</a></li>
+          <li><a href="#" class="text-white text-decoration-none">News & Events</a></li>
+          <li><a href="#" class="text-white text-decoration-none">FAQs</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Privacy policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Contacts -->
+      <div class="col-md-4 mb-3">
+        <h6 class="fw-bold">Contacts</h6>
+        <p class="mb-1">myG India Private Limited</p>
+        <p class="mb-1">Calicut myG Corporate Office, Mini Bypass,<br>Puthiyara, Kozhikode, Kerala</p>
+        <p class="mb-1"><a href="tel:+919249001001" class="text-white text-decoration-none">+91 9249001001</a></p>
+        <p class="mb-0"><a href="mailto:sales@myg.in" class="text-white text-decoration-none">sales@myg.in</a></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="border-top border-secondary mt-3">
+    <div class="container text-center py-3 small text-white-50">
+      © 2006 - 2025 myG India Private Limited | myG Online
+    </div>
+  </div>
+</footer>
+
+
+
